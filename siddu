@@ -1,0 +1,19 @@
+              Medical store system 
+•	
+Inventory Management: Tracks stock levels, manages medicine details, and automates reordering to prevent shortages.
+•	Expiry Date Tracking: Monitors medication shelf life to prevent the sale of expired products.
+•	Billing & Invoicing: Generates quick and accurate sales bills for customers.
+•	Sales & Purchase Management: Tracks supplier details, purchases, and calculates profit/loss.
+•	Search Functionality: Allows quick retrieval of medicine information. 
+Benefits
+•	Efficiency: Automates time-consuming manual tasks, saving time and human effort.
+•	Accuracy: Minimizes human errors in data entry and stock tracking.
+•	Data Security: Provides secure, centralized storage for patient and inventory data.
+•	Improved Reporting: Delivers timely, accurate reports for better business decisions. 
+Technical Aspects
+•	Technology Stack: Common implementations include PHP/MySQL, HTML, CSS, and JavaScript, often developed for web-based or desktop applications.
+•	Security: Features login systems to manage user access and protect data. 
+Operations Management
+•	Storage Zones: Effective systems often include organized zones for different types of medicines.
+•	Regulatory Compliance: Helps in adhering to safety and quality standards by tracking stock movement and managing record
+
